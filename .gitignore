@@ -1,0 +1,11 @@
+**/node_modules/**
+dist
+.idea
+.DS_Store
+tsconfig.build.tsbuildinfo
+tsconfig.tsbuildinfo
+.env
+# NanoYunhu
+config.json
+# Vitest 报告与构建产物
+.vitest/

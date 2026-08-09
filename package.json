@@ -1,0 +1,56 @@
+{
+  "name": "aoh2de-llm-playing-agent",
+  "version": "0.1.0",
+  "description": "Let LLM Play Age of History 2: DE (Agent).",
+  "license": "AGPL-3.0-or-later",
+  "author": "TASA-Ed Studio",
+  "contributors": [
+    "ccd2s <tasaedem@outlook.com>"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TASA-Ed/aoh2de-llm-playing-agent.git"
+  },
+  "bin": {
+    "aoh2de-lpa": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "src"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "dev": "rolldown -c ./rolldown.config.ts --watch",
+    "build": "rolldown -c ./rolldown.config.ts && tsc --noEmit",
+    "start": "node ./dist/index.js",
+    "start:env": "node --env-file=.env ./dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.27",
+    "@ai-sdk/provider-utils": "^5.0.25",
+    "@velin-dev/core-react": "1.0.0-beta.3",
+    "ai": "^7.0.55",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "@types/react": "^19.2.18",
+    "oxfmt": "^0.62.0",
+    "oxlint": "^1.77.0",
+    "rolldown": "^1.2.3",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.5.0"
+  }
+}
