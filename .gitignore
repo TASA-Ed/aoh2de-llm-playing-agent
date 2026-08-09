@@ -5,7 +5,5 @@ dist
 tsconfig.build.tsbuildinfo
 tsconfig.tsbuildinfo
 .env
-# NanoYunhu
-config.json
 # Vitest 报告与构建产物
 .vitest/
